@@ -1,0 +1,6 @@
+.git
+.forgejo
+.github
+.DS_Store
+wrangler.jsonc
+LICENSE
